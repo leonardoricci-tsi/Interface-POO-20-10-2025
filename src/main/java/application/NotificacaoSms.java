@@ -50,7 +50,7 @@ public class NotificacaoSms extends Notificacao {
             this.nivelPrioridade = nivel;
             System.out.println("Prioridade redefinida: " + this.nivelPrioridade);
         }else{
-            System.out.println("Nivel de perioridade invalido (1-10)");
+            System.out.println("Nivel de prioridade invalido (1-10)");
         }
     }
 }
